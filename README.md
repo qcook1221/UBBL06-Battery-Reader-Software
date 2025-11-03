@@ -13,7 +13,7 @@ Rev 01.00.00 -> Initial Release (11/03/2025)
 
 # Instructions For Use:
 1) Unzip the download file
-2) Locate the "Windows Build 01.00.00" Folder
+2) Locate the "Windows 01.00.00" Folder
 3) Click on the "read_capture.exe"
 4) If the "Windows protected your PC" pops up do the following:
    
